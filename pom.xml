@@ -4,6 +4,13 @@
   <artifactId>jlo-talendcomp-nexus</artifactId>
   <version>1.1</version>
   <name>Nexus Deployment Component</name>
+  <licenses>
+    <license>
+      <name>The Apache Software License, Version 2.0</name>
+      <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
+    </license>
+  </licenses>
+
   	<dependencies>
 		<dependency>
 			<groupId>junit</groupId>
