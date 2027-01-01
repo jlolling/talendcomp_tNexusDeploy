@@ -2,7 +2,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>de.jlo.talendcomp</groupId>
   <artifactId>jlo-talendcomp-nexus</artifactId>
-  <version>1.1</version>
+  <version>1.2</version>
   <name>Nexus Deployment Component</name>
   <licenses>
     <license>
@@ -53,14 +53,13 @@
 			<plugin>
 				<artifactId>maven-compiler-plugin</artifactId>
 				<configuration>
-					<source>1.8</source>
-					<target>1.8</target>
+					<release>17</release>
 				</configuration>
 			</plugin>
 			<plugin>
 				<groupId>de.cimt.talendcomp</groupId>
 				<artifactId>cimt-talendcomp-maven-plugin</artifactId>
-				<version>5.0</version>
+				<version>5.2.1</version>
 				<configuration>
 					<studioUserComponentFolder>${custom_component_folder}</studioUserComponentFolder>
 					<useTalendLibrariesMavenLocation>false</useTalendLibrariesMavenLocation>
